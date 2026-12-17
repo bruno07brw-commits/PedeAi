@@ -133,7 +133,7 @@ Extensões PHP necessárias ou recomendadas:
 Clone o repositório utilizando o Git:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/bruno07brw-commits/PedeAi.git
 cd PedeAi
 ```
 
@@ -144,7 +144,7 @@ Também é possível baixar o projeto pelo GitHub:
 3. Extraia os arquivos.
 4. Abra a pasta do projeto no terminal.
 
-Substitua URL_DO_REPOSITORIO pelo endereço oficial deste repositório.
+
 
 ---
 
@@ -499,106 +499,9 @@ npm audit
 
 ---
 
-## 🎨 Padronização do código
+## 👨‍💻 Desenvolvedores
 
-Para formatar os arquivos PHP:
+- Bruno Henrique Alves dos Santos
+- Ana Lívia Sousa dos Santos
 
-```bash
-php vendor/bin/pint
-```
-
-Para verificar a formatação:
-
-```bash
-php vendor/bin/pint --test
-```
-
-Para formatar CSS e JavaScript:
-
-```bash
-npx prettier --write --tab-width 4 "resources/css/**/*.css" "resources/js/**/*.js"
-```
-
-Para formatar os templates Blade:
-
-```bash
-npx blade-formatter --write --indent-size 4 "resources/views/**/*.blade.php"
-```
-
----
-
-## 🔧 Solução de problemas
-
-### Fotografias não aparecem
-
-Confira se APP_URL corresponde ao endereço utilizado no navegador.
-
-```env
-APP_URL=http://127.0.0.1:8000
-```
-
-Execute:
-
-```bash
-php artisan storage:link
-php artisan optimize:clear
-```
-
-### Erro Vite manifest not found
-
-```bash
-npm ci
-npm run build
-```
-
-### Erro de conexão com SQLite
-
-Verifique se o arquivo database/database.sqlite existe e se a extensão PDO SQLite está habilitada.
-
-### Alterações não aparecem
-
-```bash
-php artisan optimize:clear
-npm run build
-```
-
-### Permissões no Linux
-
-Caso os diretórios não tenham permissão de escrita para o usuário atual:
-
-```bash
-chmod -R u+rwX storage bootstrap/cache
-```
-
----
-
-## ⚠️ Aviso
-
-Este projeto possui finalidade acadêmica e demonstrativa.
-
-Os pagamentos são simulados e não realizam transações financeiras reais.
-
-Não utilize dados bancários reais durante os testes.
-
-O projeto não está destinado à utilização comercial em produção sem adaptações adicionais de segurança, infraestrutura e integração de pagamentos.
-
----
-
-## 👨‍💻 Desenvolvimento
-
-**PedeAí — Projeto acadêmico**
-
-Curso Técnico em Informática  
-2º ano do Ensino Médio
-
-Desenvolvido com o objetivo de aplicar conhecimentos de programação, desenvolvimento web, banco de dados e engenharia de software.
-
----
-
-<div align="center">
-
-**PedeAí**
-
-Tecnologia que aproxima clientes, estabelecimentos e entregadores.
-
-</div>
+**2º ano — Técnico em Informática**
