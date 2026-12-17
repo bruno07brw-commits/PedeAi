@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "./storefront/catalog.css";
+@import "./storefront/hero.css";
+@import "./admin/products.css";
+@import "./storefront/cart.css";
+@import "./storefront/checkout.css";
+@import "./admin/sidebar.css";
+@import "./admin/dashboard.css";
+@import "./admin/orders.css";
+@import "./admin/order-details.css";
+@import "./admin/product-form.css";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans:
+        "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+        Roboto, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+
+    /* Cor da loja: valores padrão. As configurações da loja trocam esses valores na página. */
+    --color-brand-50: #fff7ed;
+    --color-brand-100: #ffedd5;
+    --color-brand-200: #fed7aa;
+    --color-brand-300: #fdba74;
+    --color-brand-400: #fb923c;
+    --color-brand-500: #f97316;
+    --color-brand-600: #ea580c;
+    --color-brand-700: #c2410c;
+    --color-brand-800: #9a3412;
+    --color-brand-900: #7c2d12;
+    --color-brand-on: #ffffff;
+    --color-brand-secondary: #ef4444;
+}
+
+@layer base {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    :where(a, button, input, select, textarea, summary):focus-visible {
+        outline: 2px solid var(--color-brand-600);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    /* Botões */
+    .btn {
+        @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .btn-sm {
+        @apply min-h-9 px-3 py-1.5 text-xs;
+    }
+
+    .btn-primary {
+        @apply bg-brand-600 text-brand-on hover:bg-brand-700;
+    }
+
+    .btn-dark {
+        @apply bg-stone-900 text-white hover:bg-stone-700;
+    }
+
+    .btn-ghost {
+        @apply bg-white text-stone-700 ring-1 ring-inset ring-stone-300 hover:bg-stone-50;
+    }
+
+    .btn-danger {
+        @apply bg-red-600 text-white hover:bg-red-700;
+    }
+
+    .btn-success {
+        @apply bg-emerald-600 text-white hover:bg-emerald-700;
+    }
+
+    /* Campos de formulário (16 px evita o zoom automático no iPhone) */
+    .input {
+        @apply w-full rounded-xl border border-stone-300 bg-white px-3.5 py-3 text-base text-stone-900 placeholder-stone-500 focus:border-brand-600 focus:outline-none focus:ring-4 focus:ring-brand-600/15;
+    }
+
+    /* Cartões e selos */
+    .card {
+        @apply rounded-2xl border border-stone-200 bg-white shadow-sm;
+    }
+
+    .chip {
+        @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold;
+    }
+
+    .cover-fallback {
+        background: linear-gradient(
+            135deg,
+            var(--color-brand-500),
+            var(--color-brand-secondary)
+        );
+    }
+}

@@ -1,0 +1,303 @@
+/* PedeAí — Identidade visual da vitrine */
+
+body#topo {
+    background: #f7f8fa;
+    color: #18212f;
+    font-family: "Inter Variable", sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Cabeçalho */
+
+#topo > header {
+    background: #ffffff;
+    border-bottom: 1px solid #e9ebef;
+    box-shadow: 0 3px 18px rgb(0 0 0 / 3%);
+}
+
+#topo > header > div,
+#category-bar,
+#topo > main {
+    max-width: 1440px;
+}
+
+#search {
+    min-height: 46px;
+    background: #f5f6f8;
+    border: 1px solid #e9ebef;
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+#search:focus {
+    background: #ffffff;
+}
+
+#open-cart {
+    min-height: 46px;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+/* Categorias */
+
+#category-bar {
+    gap: 10px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+#category-bar .cat-pill {
+    min-height: 40px;
+    padding: 9px 20px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+#category-bar .cat-pill > span {
+    display: none;
+}
+
+#category-bar .cat-pill.is-active {
+    background: var(--color-orange-600, #ea580c);
+    border-color: transparent;
+    color: #ffffff;
+}
+
+/* Banner principal */
+
+#topo > .hero-bg {
+    max-width: 1408px;
+    min-height: 280px;
+    margin: 24px auto 0;
+    border-radius: 24px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    background-color: #25201c;
+    box-shadow: 0 12px 35px rgb(0 0 0 / 8%);
+}
+
+#topo > .hero-bg > div {
+    width: 100%;
+    max-width: none;
+    padding: 36px;
+}
+
+.hero-bg h1 {
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+}
+
+.hero-bg p {
+    color: rgb(255 255 255 / 85%);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#store-pill {
+    border: 1px solid rgb(255 255 255 / 15%);
+    font-size: 12px;
+    padding: 7px 12px;
+}
+
+/* Área do cardápio */
+
+#topo > main {
+    padding-top: 32px;
+}
+
+.category-section {
+    scroll-margin-top: 155px;
+}
+
+.category-section > h2 {
+    font-size: 24px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    margin-bottom: 20px;
+}
+
+.category-section > h2 > span {
+    display: none;
+}
+
+.category-section > div {
+    gap: 18px;
+}
+
+/* Cards dos produtos */
+
+#topo .product-card {
+    position: relative;
+    border: 1px solid #e8eaee;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 3%);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+#topo .product-card:hover {
+    transform: translateY(-3px);
+    border-color: #d9dde3;
+    box-shadow: 0 12px 30px rgb(0 0 0 / 8%);
+}
+
+.product-card > div:first-child {
+    height: 210px;
+    background: #f0f1f3;
+}
+
+.product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-card > div:nth-child(2) {
+    padding: 20px;
+}
+
+.product-card h3 {
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.4;
+    letter-spacing: -0.4px;
+}
+
+.product-card p {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #707784;
+}
+
+.product-card [data-control] button {
+    border-radius: 10px;
+    min-height: 36px;
+}
+
+/* Produtos sem fotografia */
+
+#topo .ph-bg {
+    position: relative;
+    background: #f0f1f3;
+    font-size: 0;
+}
+
+#topo .ph-bg::after {
+    content: "Foto indisponível";
+    font-size: 12px;
+    font-weight: 500;
+    color: #858b96;
+}
+
+/* Rodapé */
+
+#topo > footer {
+    background: #ffffff;
+    border-top: 1px solid #e9ebef;
+}
+
+/* Computadores */
+
+@media (min-width: 1280px) {
+    .category-section > div {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1440px) {
+    #topo > .hero-bg {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 639px) {
+    #topo > .hero-bg {
+        min-height: 235px;
+        margin: 12px;
+        border-radius: 18px;
+    }
+
+    #topo > .hero-bg > div {
+        padding: 22px;
+    }
+
+    .hero-bg h1 {
+        font-size: 28px;
+        letter-spacing: -1px;
+    }
+
+    #topo > main {
+        padding-top: 20px;
+    }
+
+    .category-section > h2 {
+        font-size: 21px;
+    }
+
+    .category-section > div {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #topo .product-card {
+        flex-direction: row;
+        align-items: stretch;
+        min-height: 148px;
+        border-radius: 14px;
+    }
+
+    .product-card > div:first-child {
+        order: 2;
+        flex-shrink: 0;
+        width: 112px;
+        height: auto;
+        min-height: 112px;
+        margin: 12px;
+        border-radius: 10px;
+    }
+
+    .product-card > div:nth-child(2) {
+        min-width: 0;
+        padding: 14px;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .product-card p {
+        font-size: 12px;
+    }
+
+    .product-card:hover {
+        transform: none;
+    }
+
+    #category-bar .cat-pill {
+        padding: 8px 15px;
+    }
+}
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+    #topo .product-card {
+        animation: none;
+        transition: none;
+    }
+
+    #topo .product-card:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,1 @@
+Extraia na raiz do PedeAi, mesclando as pastas. Substitua apenas o ProductImageSeeder.php vazio. Execute php artisan db:seed --class=ProductImageSeeder. Imagens demonstrativas geradas por IA, recortadas da previa. Mantenha public/images no Git.

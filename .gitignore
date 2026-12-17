@@ -1,0 +1,52 @@
+# Dependências
+/vendor/
+/node_modules/
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Banco de dados local
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Laravel e Vite
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/app/private/
+/storage/app/public/*
+!/storage/app/public/.gitignore
+
+# Logs e testes
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+
+# Backups
+*.bak
+*.bak-*
+*.backup
+
+# Editores
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Homestead.json
+Homestead.yaml
+/resources/views/admin-backup-8D/
+*.phpcode

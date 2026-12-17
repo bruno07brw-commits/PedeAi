@@ -1,0 +1,403 @@
+/* PEDEAI - FORMULARIOS DE PRODUTOS E CATEGORIAS */
+
+.pf-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    color: #18212f;
+}
+
+.pf-heading {
+    margin-bottom: 28px;
+}
+
+.pf-heading h1 {
+    margin: 6px 0;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.pf-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.pf-eyebrow {
+    display: block;
+    color: #ea580c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.pf-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pf-back:hover {
+    color: #ea580c;
+}
+
+.pf-container svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+.pf-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.pf-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.pf-panel {
+    padding: 26px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgb(15 23 42 / 3%);
+    min-width: 0;
+}
+
+.pf-panel-heading {
+    margin-bottom: 24px;
+}
+
+.pf-panel-heading h2 {
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.pf-panel-heading p {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.pf-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.pf-field:last-child {
+    margin-bottom: 0;
+}
+
+.pf-field label {
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.pf-field input,
+.pf-field textarea,
+.pf-field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 12px 14px;
+    border: 1px solid #dce1e7;
+    border-radius: 9px;
+    background: #fff;
+    font: inherit;
+    font-size: 14px;
+    color: #18212f;
+    outline: none;
+}
+
+.pf-field textarea {
+    resize: vertical;
+}
+
+.pf-field input:focus,
+.pf-field textarea:focus,
+.pf-field select:focus {
+    border-color: #ea580c;
+    box-shadow: 0 0 0 3px rgb(234 88 12 / 10%);
+}
+
+.pf-field small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.pf-field a {
+    color: #ea580c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pf-price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pf-price > span {
+    font-size: 16px;
+    font-weight: 700;
+    color: #64748b;
+}
+
+.pf-switch {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    cursor: pointer;
+}
+
+.pf-switch input {
+    width: 22px;
+    height: 22px;
+    accent-color: #ea580c;
+    flex-shrink: 0;
+}
+
+.pf-switch strong,
+.pf-switch small {
+    display: block;
+}
+
+.pf-switch strong {
+    font-size: 14px;
+}
+
+.pf-switch small {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.pf-image-preview {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: 2px dashed #dce1e7;
+    border-radius: 12px;
+    background: #f8fafc;
+    margin-bottom: 22px;
+}
+
+.pf-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pf-image-preview [hidden] {
+    display: none !important;
+}
+
+#product-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    color: #64748b;
+}
+
+#product-image-placeholder svg {
+    width: 44px;
+    height: 44px;
+    color: #ea580c;
+}
+
+#product-image-placeholder small {
+    font-size: 12px;
+}
+
+.pf-field input[type="file"] {
+    font-size: 12px;
+}
+
+.pf-field input[type="file"]::file-selector-button {
+    padding: 9px 12px;
+    margin-right: 10px;
+    border: 0;
+    border-radius: 6px;
+    background: #fff0e5;
+    color: #c2410c;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pf-remove-image {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #b91c1c;
+    margin-top: 16px;
+}
+
+.pf-remove-image input {
+    accent-color: #dc2626;
+}
+
+.pf-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 26px;
+    flex-wrap: wrap;
+}
+
+.pf-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.pf-primary {
+    background: #ea580c;
+    color: #fff;
+}
+
+.pf-primary:hover {
+    background: #c2410c;
+}
+
+.pf-secondary {
+    background: #fff;
+    border-color: #dce1e7;
+    color: #475569;
+}
+
+.pf-secondary:hover {
+    background: #f1f5f9;
+}
+
+.pf-errors {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 24px;
+    font-size: 13px;
+}
+
+.pf-errors ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.pf-success {
+    padding: 16px;
+    margin-bottom: 24px;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    font-size: 14px;
+}
+
+.pf-category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pf-category-card {
+    border: 1px solid #e5e7eb;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.pf-category-card h3 {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.pf-category-meta {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+.pf-category-card .pf-actions {
+    margin-top: 16px;
+}
+
+@media (max-width: 1100px) {
+    .pf-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 639px) {
+    .pf-container {
+        padding: 20px 12px;
+    }
+
+    .pf-heading h1 {
+        font-size: 26px;
+    }
+
+    .pf-panel {
+        padding: 18px;
+    }
+
+    .pf-field input,
+    .pf-field select,
+    .pf-field textarea {
+        font-size: 16px;
+    }
+
+    .pf-actions > * {
+        flex: 1;
+    }
+}
+
+/* Corrige a visualização da fotografia do produto */
+.pf-image-preview img[hidden],
+#product-image-placeholder[hidden] {
+    display: none !important;
+}
+
+.pf-image-preview img:not([hidden]) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#product-image-placeholder:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
