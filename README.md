@@ -502,6 +502,5 @@ npm audit
 ## 👨‍💻 Desenvolvedores
 
 - Bruno Henrique Alves dos Santos
-- Ana Lívia Sousa dos Santos
 
 **2º ano — Técnico em Informática**
